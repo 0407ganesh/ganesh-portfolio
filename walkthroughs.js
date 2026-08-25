@@ -1,0 +1,27 @@
+/*
+  HOW TO ADD OR EDIT A WALKTHROUGH
+  --------------------------------
+  1. Copy one of the { ... } blocks below (including the commas).
+  2. Paste it inside the [ ] list, anywhere you like.
+  3. Change the text between the quotes " " for each field.
+  4. Save the file (on GitHub: click the pencil icon, edit, then "Commit changes").
+  5. Your live site updates automatically within a minute — no other files need to change.
+
+  FIELD GUIDE
+  - platform:    "OverTheWire", "TryHackMe", "HackTheBox", etc.
+  - title:       Name of the room / level / box.
+  - description: 1-2 short sentences on what it covers.
+  - status:      "completed" or "in-progress"
+  - link:        Link to your write-up (Notion, GitHub, blog, PDF). Leave as "" if you don't have one yet.
+*/
+
+const WALKTHROUGHS = [
+  // Empty for now — copy the template below to add your first walkthrough.
+  // {
+  //   platform: "OverTheWire",
+  //   title: "Bandit — Full Series",
+  //   description: "Level-by-level walkthrough covering Linux fundamentals, file permissions, and basic privilege escalation.",
+  //   status: "completed",
+  //   link: ""
+  // },
+];
