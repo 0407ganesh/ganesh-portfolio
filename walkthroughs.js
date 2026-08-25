@@ -16,6 +16,13 @@
 */
 
 const WALKTHROUGHS = [
+    {
+    platform: "OverTheWire",
+    title: "Bandit — Full Series (Levels 0–33)",
+    description: "Complete level-by-level walkthrough of the Bandit wargame, covering SSH login, file permissions, hidden files, find/grep/sort filtering, base64 and ROT13 decoding, hex dumps, and multi-layer decompression to escalate through each level.",
+    status: "completed",
+    link: ""
+  },
   // Empty for now — copy the template below to add your first walkthrough.
   // {
   //   platform: "OverTheWire",
