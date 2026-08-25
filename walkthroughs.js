@@ -31,4 +31,11 @@ const WALKTHROUGHS = [
   //   status: "completed",
   //   link: ""
   // },
+  {
+    platform: "OverTheWire",
+    title: "Bandit Over the wire",
+    description: "Worked through the OverTheWire Bandit wargame from Level 0 to Level 33, practicing Linux fundamentals, SSH access, file discovery, hidden files, permissions, and command-line problem solving. This walkthrough shows my hands-on approach to enumeration and structured troubleshooting across progressively harder challenges.",
+    status: "completed",
+    link: ""
+  },
 ];
